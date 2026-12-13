@@ -312,6 +312,7 @@
 | 微信公众号兴业银行信用卡 | 数据 | app/com.tencent.mm/微信公众号兴业银行信用卡.js |
 | 微信公众号农业银行信用卡 | 数据 | app/com.tencent.mm/微信公众号农业银行信用卡.js |
 | 微信公众号北京农商银行 | 数据 | app/com.tencent.mm/微信公众号北京农商银行.js |
+| 微信公众号华夏银行 | 数据 | app/com.tencent.mm/微信公众号华夏银行.js |
 | 微信公众号华夏银行信用卡 | 数据 | app/com.tencent.mm/微信公众号华夏银行信用卡.js |
 | 微信公众号南京银行 | 数据 | app/com.tencent.mm/微信公众号南京银行.js |
 | 微信公众号哈尔滨银行 | 数据 | app/com.tencent.mm/微信公众号哈尔滨银行.js |
